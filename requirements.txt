@@ -1,0 +1,6 @@
+# ffmpeg is a SYSTEM dependency, not a pip package — install it separately
+# and make sure `ffmpeg` is on your PATH.
+
+google-genai      # Gemini — writes the script (main.py)
+openai-whisper    # word-level transcription for subtitle timings (pulls in torch)
+requests          # ElevenLabs TTS + Telegram Bot API calls

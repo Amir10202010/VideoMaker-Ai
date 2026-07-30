@@ -1,3 +1,17 @@
+# Secrets
+.env
+
+# Local Telegram Bot API server
 telegram-bot-api/
-fon.mp4
-content/video3.mp4
+
+# Generated media + intermediates (fon.mp4, topic.wav, subtitles.ass, content/*.mp4)
+*.mp4
+*.wav
+*.ass
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store

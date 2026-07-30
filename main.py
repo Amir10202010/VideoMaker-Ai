@@ -9,11 +9,12 @@ from google.genai import types
 import whisper
 
 # === CONFIGURATION ===
-GEMINI_API_KEY = ""
-ELEVENLABS_API_KEY = ""
-VOICE_ID = ""
-BOT_TOKEN = ""
-USER_ID = ""
+# All credentials come from the environment — see .env.example
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
+ELEVENLABS_API_KEY = os.getenv("ELEVENLABS_API_KEY", "")
+VOICE_ID = os.getenv("VOICE_ID", "")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "")
+USER_ID = os.getenv("USER_ID", "")
 
 TOPICS_FILE = "topics.json"
 AUDIO_FILE = "topic.wav"

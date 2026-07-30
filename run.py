@@ -3,8 +3,8 @@ import time
 import os
 import main
 
-BOT_TOKEN = ""
-USER_ID =  # число, не строка
+BOT_TOKEN = os.getenv("BOT_TOKEN", "")
+USER_ID = int(os.getenv("USER_ID", "0"))  # число, не строка
 API_URL = f"http://localhost:8081/bot{BOT_TOKEN}"
 
 def send_message(chat_id, text):
